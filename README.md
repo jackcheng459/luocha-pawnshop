@@ -70,10 +70,10 @@ npx vercel@latest deploy --prod
 - `public/audio/`：音频资产与授权说明
 - `docs/`：设计、接入和素材说明
 
-## 开源与素材说明
+## 许可与素材说明
 
-代码采用 MIT License。
+本仓库中程建都有权许可的原创部分自本次许可变更起采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方材料保留原有许可和署名，已授出的旧版许可不受影响。
 
 当前仓库内 BGM `public/audio/bgm/a-really-dark-alley.mp3` 来自 Wikimedia Commons / Free Music Archive，许可为 CC0 1.0。程序化音效由 Web Audio API 实时生成。
 
-本地文件 `public/audio/bgm/luocha.mp3` 和根目录 `罗刹当铺.mp3` 未纳入开源仓库，避免授权边界不清影响公开分发。`Night-Patrol` 仅作为交互设计参考，本项目未复制其代码和素材。
+本地文件 `public/audio/bgm/luocha.mp3` 和根目录 `罗刹当铺.mp3` 未纳入公开仓库，避免授权边界不清影响公开分发。`Night-Patrol` 仅作为交互设计参考，本项目未复制其代码和素材。
